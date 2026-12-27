@@ -429,3 +429,5 @@ jobs:
 
           print('RESULT|done|elapsed=%ds' % int(time.time() - T0), flush=True)
           PY
+
+# OIDC federation checks (JFrog, GCP STS, Tailscale).
